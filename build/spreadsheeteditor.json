@@ -404,7 +404,7 @@
         "deploy": [
             "increment-build",
             "deploy-app-main",
-            "deploy-app-mobile",
+            
             "deploy-app-embed"
         ]
     }

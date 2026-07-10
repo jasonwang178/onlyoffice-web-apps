@@ -391,7 +391,7 @@
             "increment-build",
             "deploy-app-main",
             "deploy-reporter",
-            "deploy-app-mobile",
+            
             "deploy-app-embed"
         ]
     }
