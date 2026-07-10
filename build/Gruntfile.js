@@ -139,7 +139,17 @@ module.exports = function(grunt) {
     grunt.loadNpmTasks('grunt-contrib-less');
     grunt.loadNpmTasks('grunt-contrib-requirejs');
     grunt.loadNpmTasks('grunt-contrib-concat');
-    grunt.loadNpmTasks('grunt-contrib-imagemin');
+    // manufact: grunt-contrib-imagemin ships x86_64-only prebuilt binaries
+    // (optipng/jpegtran) that break cross-arch container builds. Replace the
+    // task with a plain copy — upstream images are already optimized.
+    // grunt.loadNpmTasks('grunt-contrib-imagemin');
+    grunt.registerMultiTask('imagemin', 'Copy images without re-optimizing.', function () {
+        this.files.forEach(function (f) {
+            f.src.forEach(function (src) {
+                grunt.file.copy(src, f.dest);
+            });
+        });
+    });
     grunt.loadNpmTasks('grunt-contrib-cssmin');
     grunt.loadNpmTasks('grunt-contrib-htmlmin');
     grunt.loadNpmTasks('grunt-json-minify');
