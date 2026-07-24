@@ -1,0 +1,23 @@
+{
+  "name": "Manufact Automation",
+  "guid": "asc.{9C8F3E52-6A4B-4D2E-B10A-5B8E2F7C4A31}",
+  "version": "1.0.0",
+  "variations": [
+    {
+      "description": "Document automation channel for the desktop shell (headless system plugin).",
+      "url": "index.html",
+      "icons": [],
+      "isViewer": true,
+      "EditorsSupport": ["word", "cell", "slide"],
+      "isVisual": false,
+      "isModal": false,
+      "isInsideMode": false,
+      "initDataType": "none",
+      "initData": "",
+      "isUpdateOleOnResize": false,
+      "buttons": [],
+      "type": "system",
+      "isSystem": true
+    }
+  ]
+}
